@@ -1,0 +1,25 @@
+{
+  "name": "paperkit",
+  "version": "1.0.0",
+  "description": "",
+  "author": "Vladislav Gladun",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gladunvv/paperkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gladunvv/paperkit/issues"
+  },
+  "homepage": "https://github.com/gladunvv/paperkit#readme",
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "license": "ISC"
+}
